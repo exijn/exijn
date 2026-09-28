@@ -14,6 +14,7 @@ Spring Security · JPA · QueryDSL · MySQL · MariaDB · Nginx · JUnit 5 · Te
 ## Open Source
 
 * **Gradle** — [Document supported `WorkParameters` types · #38952](https://github.com/gradle/gradle/pull/38952)
+* **Jackson Databind** — [Allow `BeanSerializerModifier` to override property serializers · #6173](https://github.com/FasterXML/jackson-databind/pull/6173)
 * **Springdoc OpenAPI** — [Fix embedded ID relation response schemas · #3334](https://github.com/springdoc/springdoc-openapi/pull/3334)
 * **ktlint** — [Add KDoc comment format rule · #3369](https://github.com/ktlint/ktlint/pull/3369)
 * **Java Operator SDK** — [Detect dependent resource API version changes · #3536](https://github.com/operator-framework/java-operator-sdk/pull/3536)
