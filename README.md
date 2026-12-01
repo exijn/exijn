@@ -5,6 +5,8 @@ Backend Developer from South Korea 🇰🇷
 Kotlin과 Java, Spring Boot를 기반으로 백엔드 서비스를 개발하고 있습니다.
 서비스 운영과 안정적인 서버 구조 등에 관심이 많습니다.
 
+[![Personal Website](https://img.shields.io/badge/Portfolio-exijn.com-282C36?style=flat-square&logo=googlechrome&logoColor=white)](https://exijn.com/)
+
 ### Tech Stack
 
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"> <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
@@ -28,3 +30,5 @@ Spring Security · JPA · QueryDSL · MySQL · MariaDB · Nginx · JUnit 5 · Te
 ---
 
 > **Build practical backend services that people actually use.**
+
+---
